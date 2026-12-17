@@ -1,3 +1,0 @@
-district,sigma,sigma_bar,theta
-district_4,16.39%,17.92%,16.92%
-district_8,12.21%,13.49%,12.65%
