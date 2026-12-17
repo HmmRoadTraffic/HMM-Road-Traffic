@@ -1,0 +1,9 @@
+               FORMAT:
+DTW(district_i , district_j):direction-based,magnitude-based,overall
+
+###########################################################
+    {flow}
+###########################################################
+DTW(district_3 , district_7):222.899,240.24,234.17
+d_direction: 222.89862721814325
+d_magnitude: 240.23958944461836
